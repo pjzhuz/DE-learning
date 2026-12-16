@@ -1,0 +1,43 @@
+﻿原第几天,原Python或机器学习主题,原数据库主题,归入知识模块,模块第几课,新入口
+1,绪论,数据库基础概念入门,监督学习与评估 | 数据库设计,1 | 1,#knowledge/m01 | #knowledge/d01
+2,Python入门,数据库基础与Python应用,Python与数据处理 | 数据库设计,1 | 2,#knowledge/p01 | #knowledge/d02
+3,函数与NumPy,范式进阶：3NF与BCNF,Python与数据处理 | 数据库设计,2 | 3,#knowledge/p02 | #knowledge/d03
+4,数学基础 — 线性代数,ER图设计实战 — 在线书店案例,Python与数据处理 | 数据库设计,8 | 4,#knowledge/p03 | #knowledge/d04
+5,数学基础 — 微积分,范式判断专题练习,Python与数据处理 | 数据库设计,9 | 5,#knowledge/p04 | #knowledge/d05
+6,数学基础 — 概率论,ER图转关系模式 — 从概念设计到逻辑设计,Python与数据处理 | 数据库设计,10 | 6,#knowledge/p05 | #knowledge/d06
+7,第一周复习 — Python基础与数学回顾,第一周综合检测 — 数据库基础,Python与数据处理 | 数据库设计,11 | 7,#knowledge/p06 | #knowledge/d07
+8,线性回归（一）,SQL查询入门 — SELECT与WHERE,监督学习与评估 | SQL查询,2 | 1,#knowledge/m02 | #knowledge/s01
+9,线性回归（二）— 多元回归与梯度下降,SQL进阶 — JOIN连接查询,监督学习与评估 | SQL查询,3 | 2,#knowledge/m03 | #knowledge/s02
+10,模型评估与正则化,SQL进阶 — GROUP BY、HAVING与子查询,监督学习与评估 | SQL查询,4 | 3,#knowledge/m04 | #knowledge/s03
+11,逻辑回归（一）,SQL综合实战 — 复杂查询练习,监督学习与评估 | SQL查询,5 | 5,#knowledge/m05 | #knowledge/s05
+12,逻辑回归（二）— 数学原理与评估方法,SQL进阶 — 窗口函数（Window Functions）,监督学习与评估 | SQL查询,6 | 4,#knowledge/m06 | #knowledge/s04
+13,逻辑回归（三）— 多项逻辑回归与Softmax,SQL综合实战 — 构建分析报告,监督学习与评估 | SQL查询,7 | 6,#knowledge/m07 | #knowledge/s06
+14,第二周复习 — 回归方法与分类入门,第二周综合检测 — SQL实战,监督学习与评估 | SQL查询,8 | 7,#knowledge/m08 | #knowledge/s07
+15,LDA（线性判别分析）,B+树索引 — MySQL InnoDB的核心数据结构,监督学习与评估 | 数据库运行与进阶,9 | 1,#knowledge/m09 | #knowledge/o01
+16,QDA（二次判别分析）,MySQL索引类型详解,监督学习与评估 | 数据库运行与进阶,10 | 2,#knowledge/m10 | #knowledge/o02
+17,朴素贝叶斯（Naive Bayes）,EXPLAIN执行计划分析,监督学习与评估 | 数据库运行与进阶,11 | 3,#knowledge/m11 | #knowledge/o03
+18,朴素贝叶斯实践与模型选择,索引优化实战,监督学习与评估 | 数据库运行与进阶,12 | 4,#knowledge/m12 | #knowledge/o04
+19,Ridge回归（岭回归）— L2正则化,索引优化综合练习,监督学习与评估 | 数据库运行与进阶,13 | 5,#knowledge/m13 | #knowledge/o05
+20,Lasso回归与弹性网（Elastic Net）,数据库性能调优综合报告,监督学习与评估 | 数据库运行与进阶,14 | 6,#knowledge/m14 | #knowledge/o06
+21,第三周综合回顾 — 分类方法与正则化,第三周综合检测 — 索引与性能优化,监督学习与评估 | 数据库运行与进阶,15 | 7,#knowledge/m15 | #knowledge/o07
+22,KNN（K-Nearest Neighbors，K近邻）,ACID与事务管理,监督学习与评估 | 数据库运行与进阶,16 | 8,#knowledge/m16 | #knowledge/o08
+23,KNN进阶 — 加速近邻搜索,事务隔离级别详解,监督学习与评估 | 数据库运行与进阶,17 | 9,#knowledge/m17 | #knowledge/o09
+24,决策树（Decision Tree）— 信息论基础,MVCC（多版本并发控制）,监督学习与评估 | 数据库运行与进阶,18 | 10,#knowledge/m18 | #knowledge/o10
+25,决策树进阶 — CART与剪枝,MySQL锁机制与并发实践,监督学习与评估 | 数据库运行与进阶,19 | 11,#knowledge/m19 | #knowledge/o11
+26,随机森林（Random Forest）— Bagging集成,事务与并发综合测试,监督学习与评估 | 数据库运行与进阶,20 | 12,#knowledge/m20 | #knowledge/o12
+27,随机森林进阶 — 特征重要性与调参,并发场景实战 — 电商秒杀与转账,监督学习与评估 | 数据库运行与进阶,21 | 13,#knowledge/m21 | #knowledge/o13
+28,第四周综合回顾 — KNN、决策树与随机森林,第四周综合检测 — 事务与并发控制,监督学习与评估 | 数据库运行与进阶,22 | 14,#knowledge/m22 | #knowledge/o14
+29,AdaBoost（自适应增强）— Boosting入门,存储过程（Stored Procedure）,监督学习与评估 | 数据库运行与进阶,23 | 15,#knowledge/m23 | #knowledge/o15
+30,GBDT与XGBoost — Boosting的巅峰,触发器（Trigger）,监督学习与评估 | 数据库运行与进阶,24 | 16,#knowledge/m24 | #knowledge/o16
+31,SVM（支持向量机）— 最大间隔分类器,数据库备份与恢复,监督学习与评估 | 数据库运行与进阶,25 | 17,#knowledge/m25 | #knowledge/o17
+32,SVM进阶 — 核技巧与软间隔,存储过程实战练习,监督学习与评估 | 数据库运行与进阶,26 | 18,#knowledge/m26 | #knowledge/o18
+33,感知机与神经网络入门,触发器与视图综合练习,神经网络 | 数据库运行与进阶,1 | 19,#knowledge/n01 | #knowledge/o19
+34,反向传播（Backpropagation）,备份恢复综合模拟,神经网络 | 数据库运行与进阶,3 | 20,#knowledge/n03 | #knowledge/o20
+35,第五周综合回顾 — Boosting、SVM与神经网络,第五周综合检测 — 存储过程、触发器、视图与备份,监督学习与评估 | 数据库运行与进阶,27 | 21,#knowledge/m27 | #knowledge/o21
+36,PCA（主成分分析）— 线性降维,NoSQL数据库入门,神经网络 | 降维与聚类 | 数据库运行与进阶,2 | 1 | 22,#knowledge/n02 | #knowledge/u01 | #knowledge/o22
+37,PCA进阶 — 可视化与选择,Redis — 高性能缓存数据库,神经网络 | 降维与聚类 | 数据库运行与进阶,4 | 2 | 23,#knowledge/n04 | #knowledge/u02 | #knowledge/o23
+38,K-Means聚类 — 无监督学习入门,向量数据库（Vector Database）,神经网络 | 降维与聚类 | 数据库运行与进阶,5 | 3 | 24,#knowledge/n05 | #knowledge/u03 | #knowledge/o24
+39,层次聚类与DBSCAN,数据库集群与分布式架构,神经网络 | 降维与聚类 | 数据库运行与进阶,6 | 4 | 25,#knowledge/n06 | #knowledge/u04 | #knowledge/o25
+40,数据清洗与特征工程,NoSQL vs SQL 全面对比,Python与数据处理 | 数据库运行与进阶,7 | 26,#knowledge/p07 | #knowledge/o26
+41,sklearn Pipeline — 机器学习工作流自动化,现代数据库生态全景,Python与数据处理 | 数据库运行与进阶,12 | 27,#knowledge/p08 | #knowledge/o27
+42,六周系统复习 — 全算法对比与项目实战,六周数据库综合检测 — 最终盘点,监督学习与评估 | 数据库运行与进阶,28 | 28,#knowledge/m28 | #knowledge/o28

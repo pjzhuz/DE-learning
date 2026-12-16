@@ -1,0 +1,13 @@
+﻿order_id,user_id,name,date,status,amount
+O101,U01,小林,2026-11-02,completed,120
+O102,U01,小林,2026-11-18,completed,80
+O103,U02,小周,2026-11-03,completed,60
+O104,U02,小周,2026-11-08,cancelled,100
+O105,U03,小陈,2026-11-05,completed,200
+O106,U03,小陈,2026-11-15,completed,50
+O106,U03,小陈,2026-11-15,completed,50
+O107,U04,小吴,2026-11-20,completed,
+O108,U05,小赵,2026-11-21,completed,90
+O109,U05,小赵,2026-11-25,completed,110
+O110,U06,小李,2026-11-26,cancelled,60
+O111,U03,小陈,2026-11-28,completed,70
